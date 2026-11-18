@@ -245,7 +245,7 @@ linters:
           disabled: true
         - name: filename-format
           arguments:
-            - ^[_a-z][_a-z0-9]*.go$
+            - ^[_a-z][_a-z0-9]*\.go$
         - name: flag-parameter
           disabled: true
         - name: forbidden-call-in-wg-go
