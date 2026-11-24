@@ -313,9 +313,6 @@ timezsh() {
   for i in $(seq 1 10); do /usr/bin/time $shell -i -c exit; done
 }
 
-# Added by GDK bootstrap
-eval "$(/opt/homebrew/bin/mise activate zsh)"
-
 # Set up fzf key bindings and fuzzy completion
 # https://github.com/junegunn/fzf#setting-up-shell-integration
 source <(fzf --zsh)
