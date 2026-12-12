@@ -3,3 +3,7 @@
 /.vscode/
 /bin/
 cspell-project-words.txt
+# goenv file
+.go-version
+
+**/.claude/settings.local.json
