@@ -12,8 +12,9 @@
 - Only comment non-obvious parts of the code. Prefer self explaining code.
 - Never commit secrets or large binary files
 - Write code with less indentation as possible, prefer early exit
-- Don't add yourself to commit messages
+- Don't add yourself to commit messages: never add `Co-Authored-By: Claude` trailers, "Generated with Claude Code" lines, or any similar attribution to commits or pull requests
 - Do not commit or push unless explicitly asked to. If the task involves code changes, stop after the code is working.
 - When creating Dockerfiles pin base image versions (never use `latest`)
 - Follow https://www.conventionalcommits.org/ in commit messages
 - Add a comment with example input next to every regular expression you write
+- Always reply to the user in English
