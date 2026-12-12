@@ -75,8 +75,8 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # ZSH_CUSTOM=/path/to/new-custom-folder
 
 # Lazy loading zsh-nvm
-export NVM_LAZY_LOAD=true
-export NVM_COMPLETION=true
+# export NVM_LAZY_LOAD=true
+# export NVM_COMPLETION=true
 
 # Which plugins would you like to load?
 # Standard plugins can be found in ~/.oh-my-zsh/plugins/*
@@ -89,7 +89,7 @@ plugins=(
 	poetry
 	virtualenv
 	zsh-bat # https://github.com/fdellwing/zsh-bat#install
-	zsh-nvm # https://github.com/lukechilds/zsh-nvm#as-an-oh-my-zsh-custom-plugin
+	# zsh-nvm # https://github.com/lukechilds/zsh-nvm#as-an-oh-my-zsh-custom-plugin
 	zsh-autosuggestions # https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md#oh-my-zsh
 	zsh-syntax-highlighting # https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md#oh-my-zsh
 	you-should-use # https://github.com/MichaelAquilina/zsh-you-should-use#installation
@@ -316,6 +316,12 @@ timezsh() {
 # Set up fzf key bindings and fuzzy completion
 # https://github.com/junegunn/fzf#setting-up-shell-integration
 source <(fzf --zsh)
+
+# Open the latest Claude Code assistant response in $EDITOR (pass N for older ones)
+alias clast='python3 ~/.claude/last-response.py'
+
+# For LSP tools like findReferences and goToDefinition in Claude Code
+export ENABLE_LSP_TOOL=1
 
 # rg config
 export RIPGREP_CONFIG_PATH="$HOME/.config/rg/.ripgreprc"
