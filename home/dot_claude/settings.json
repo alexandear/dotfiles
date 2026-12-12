@@ -1,11 +1,11 @@
 {
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODE": "haiku"
+  },
   "permissions": {
     "defaultMode": "auto"
   },
-  "skipAutoPermissionPrompt": true,
-  "enabledPlugins": {
-    "gopls-lsp@claude-plugins-official": true
-  },
+  "model": "sonnet",
   "hooks": {
     "PreToolUse": [
       {
@@ -28,6 +28,86 @@
           }
         ]
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/caffeinate.sh start"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/caffeinate.sh stop"
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/caffeinate.sh stop"
+          }
+        ]
+      }
     ]
-  }
+  },
+  "enabledPlugins": {
+    "gopls-lsp@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "humanizer@humanizer": true,
+    "modern-go-guidelines@goland-claude-marketplace": true,
+    "code-modernization@claude-plugins-official": false,
+    "modern-python-guidelines@modern-python-claude-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "humanizer": {
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      }
+    },
+    "goland-claude-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "JetBrains/go-modern-guidelines"
+      }
+    },
+    "modern-python-claude-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "arwtyxouymz/modern-python-guidelines"
+      }
+    }
+  },
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-opus-5": {
+      "effortLevel": "high"
+    }
+  },
+  "advisorModel": "opus",
+  "pluginConfigs": {
+    "code-modernization@claude-plugins-official": {
+      "options": {
+        "track": "auto",
+        "panel": "auto",
+        "xray": true,
+        "telemetry": true
+      }
+    }
+  },
+  "autoMemoryEnabled": false,
+  "switchModelsOnFlag": false,
+  "agentPushNotifEnabled": true,
+  "skipAutoPermissionPrompt": true
 }
