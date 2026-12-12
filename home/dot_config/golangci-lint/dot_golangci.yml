@@ -345,7 +345,7 @@ linters:
       exported-fields-are-used: false
       local-variables-are-used: false
       generated-is-used: false
-      parameters-are-used: false
+      parameters-are-used: true
     unqueryvet:
       check-sql-builders: true
       check-aliased-wildcard: true
