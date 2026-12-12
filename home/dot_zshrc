@@ -124,18 +124,22 @@ fi
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-# brew install go@1.21
-alias go1.21="/opt/homebrew/Cellar/go@1.21/1.21.13_1/bin/go"
+if [[ $OSTYPE == darwin* ]]; then
+  # brew install go@1.21
+  alias go1.21="/opt/homebrew/Cellar/go@1.21/1.21.13_1/bin/go"
 
-# brew install go@1.25
-alias go1.25="/opt/homebrew/Cellar/go@1.25/1.25.10/bin/go"
+  # brew install go@1.25
+  alias go1.25="/opt/homebrew/Cellar/go@1.25/1.25.10/bin/go"
+fi
 
 # go run golang.org/dl/go1.26rc3@latest download
 # go install golang.org/dl/go1.26rc3@latest
 alias go1.26="go1.26rc3"
 
-# brew install --build-from-source ./Formula/g/golangci-lint@1.64.rb
-alias golangci-lint@1.64="/opt/homebrew/Cellar/golangci-lint@1.64/1.64.8/bin/golangci-lint@1.64"
+if [[ $OSTYPE == darwin* ]]; then
+  # brew install --build-from-source ./Formula/g/golangci-lint@1.64.rb
+  alias golangci-lint@1.64="/opt/homebrew/Cellar/golangci-lint@1.64/1.64.8/bin/golangci-lint@1.64"
+fi
 
 # golangci-lint v1.64
 alias lnt164="golangci-lint@1.64 run --config=~/.config/golangci-lint/.golangci-v164.yml"
@@ -186,9 +190,11 @@ alias kctx="kubectx"
 alias kns="kubens"
 
 # https://www.reddit.com/r/commandline/comments/1gn6wf1/comment/lw89rx3/
-copy() {
-  osascript -e "set the clipboard to (POSIX file \"$PWD/$1\")"
-}
+if [[ $OSTYPE == darwin* ]]; then
+  copy() {
+    osascript -e "set the clipboard to (POSIX file \"$PWD/$1\")"
+  }
+fi
 
 # Automatically activate virtual env
 # https://dev.to/moniquelive/auto-activate-and-deactivate-python-venv-using-zsh-4dlm
@@ -225,7 +231,7 @@ alias stop-docker="limactl stop docker"
 # flags, respectively.  To suppress this warning, set the
 # environment variable APPLE_SSH_ADD_BEHAVIOR as described in
 # the ssh-add(1) manual page.
-export APPLE_SSH_ADD_BEHAVIOR="macos"
+[[ $OSTYPE == darwin* ]] && export APPLE_SSH_ADD_BEHAVIOR="macos"
 
 # export NVM_DIR="$HOME/.nvm"
 # [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
@@ -261,7 +267,7 @@ export PATH=$HOME/go/bin:$PATH
 export PATH="$PATH":"$HOME/.pub-cache/bin"
 
 # Use 'gnumake' as 'make'.
-export PATH="/opt/homebrew/opt/make/libexec/gnubin:$PATH"
+[[ $OSTYPE == darwin* ]] && export PATH="/opt/homebrew/opt/make/libexec/gnubin:$PATH"
 
 # kubernetes package manager https://krew.sigs.k8s.io/docs/user-guide/setup/install/
 export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
@@ -273,10 +279,10 @@ export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
 
 # Load GitHub CLI completion. To generate the completion script, run:
 #   gh completion -s zsh > ~/.zsh/completion/gh.zsh && echo 'source ~/.zsh/completion/gh.zsh' >> ~/.zshrc
-source ~/.zsh/completion/gh.zsh
+[[ -r ~/.zsh/completion/gh.zsh ]] && source ~/.zsh/completion/gh.zsh
 
 # Add libpq into PATH
-export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+[[ $OSTYPE == darwin* ]] && export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
 # https://linuxcommand.org/lc3_man_pages/cdh.html
 # The variable CDPATH defines the search path for the directory containing
@@ -293,18 +299,18 @@ fi
 
 # gotiplocal loads the Go tip version
 gotiplocal() {
-    PATH="/Users/alexandear/src/go.googlesource.com/go/bin:${PATH}"
+    PATH="$HOME/src/go.googlesource.com/go/bin:${PATH}"
     export PATH
 }
 
 # gostable unloads the Go tip version
 gostable() {
-    PATH=$(echo "$PATH" | sed -e 's|/Users/alexandear/src/go.googlesource.com/go/bin:||')
+    PATH=$(echo "$PATH" | sed -e "s|$HOME/src/go.googlesource.com/go/bin:||")
     export PATH
 }
 
 # direnv hook https://direnv.net/docs/hook.html
-eval "$(direnv hook zsh)"
+(( $+commands[direnv] )) && eval "$(direnv hook zsh)"
 
 
 # https://blog.mattclemente.com/2020/06/26/oh-my-zsh-slow-to-load/#measuring-plugin-load-time
@@ -315,7 +321,7 @@ timezsh() {
 
 # Set up fzf key bindings and fuzzy completion
 # https://github.com/junegunn/fzf#setting-up-shell-integration
-source <(fzf --zsh)
+(( $+commands[fzf] )) && source <(fzf --zsh)
 
 # Open the latest Claude Code assistant response in $EDITOR (pass N for older ones)
 alias clast='python3 ~/.claude/last-response.py'
@@ -325,3 +331,4 @@ export ENABLE_LSP_TOOL=1
 
 # rg config
 export RIPGREP_CONFIG_PATH="$HOME/.config/rg/.ripgreprc"
+
