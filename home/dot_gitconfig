@@ -120,8 +120,8 @@
 [maintenance]
 	repo = ~/src/github.com/golangci/golangci-lint
 [credential "https://github.com"]
-	helper = !/opt/homebrew/bin/gh auth git-credential
+	helper = !gh auth git-credential
 [credential "https://gist.github.com"]
-	helper = !/opt/homebrew/bin/gh auth git-credential
+	helper = !gh auth git-credential
 [credential]
 	helper = cache --timeout 3600
