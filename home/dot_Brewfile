@@ -1,164 +1,390 @@
-# Generated with `brew bundle dump`
-# https://github.com/Homebrew/homebrew-bundle
-
+tap "aerospike/tools"
 tap "dart-lang/dart"
+tap "dlvhdr/formulae"
 tap "hougesen/tap"
+tap "iagooar/qqqa"
+tap "jordond/tap"
 tap "krishkrosh/apps"
 tap "quarkdown-labs/quarkdown"
+# Run your GitHub Actions locally
 brew "act"
-brew "webp"
-brew "btop"
-brew "buf"
-brew "checkmake"
-brew "chezmoi"
-brew "cmake"
-brew "codespell"
-brew "lima"
-brew "colima"
-brew "coreutils"
-brew "diff-so-fancy"
-brew "direnv"
-brew "docker"
-brew "docker-compose"
-brew "docutils"
-brew "dpkg"
-brew "exiftool"
-brew "fd"
-brew "fzf"
-brew "gh"
-brew "git"
-brew "git-lfs"
-brew "git-who"
-brew "glab"
-brew "gnu-sed"
-brew "gnupg"
-brew "go"
-brew "go-task"
-brew "go@1.21"
-brew "go@1.23"
-brew "goenv"
-brew "golangci-lint"
-brew "golangci-lint@1.64", link: true
-brew "gpgme"
-brew "graphicsmagick"
-brew "groff"
-brew "heimdal"
-brew "htop"
-brew "hugo"
-brew "hunspell"
-brew "lazydocker"
-brew "libiconv"
+# C library implementing the SSH2 protocol
 brew "libssh2"
+# Download with resuming and segmented downloading
+brew "aria2"
+# Code searching, linting, rewriting
+brew "ast-grep"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Bash Automated Testing System
+brew "bats-core"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
+# New way of working with Protocol Buffers
+brew "buf"
+# Linter/analyzer for Makefiles
+brew "checkmake"
+# Manage your dotfiles across multiple diverse machines, securely
+brew "chezmoi"
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
+# Cross-platform make
+brew "cmake"
+# Fix common misspellings in source code and text files
+brew "codespell"
+# Linux virtual machines
+brew "lima"
+# Container runtimes on MacOS (and Linux) with minimal setup
+brew "colima"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Debugger for the Go programming language
+brew "delve"
+# Image format providing lossless and lossy compression for web images
+brew "webp"
+# Good-lookin' diffs with diff-highlight and more
+brew "diff-so-fancy"
+# Diff that understands syntax
+brew "difftastic"
+# Load/unload environment variables based on $PWD
+brew "direnv"
+# Tool for exploring each layer in a docker image
+brew "dive"
+# Pack, ship and run any application as a lightweight container
+brew "docker"
+# Docker CLI plugin for extended build capabilities with BuildKit
+brew "docker-buildx"
+# Isolated development environments using Docker
+brew "docker-compose"
+# Text processing system for reStructuredText
+brew "docutils"
+# .NET Core
+brew "dotnet@8", link: true
+# Debian package management system
+brew "dpkg"
+# Perl lib for reading and writing EXIF metadata
+brew "exiftool"
+# Modern, maintained replacement for ls
+brew "eza"
+# Like neofetch, but much faster because written mostly in C
+brew "fastfetch"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Distributed revision control system
+brew "git"
+# Quickly rewrite git repository history
+brew "git-filter-repo"
+# Git extension for versioning large files
+brew "git-lfs"
+# Submit git branches to gerrit for review
+brew "git-review"
+# Git blame for file trees
+brew "git-who"
+# Audit git repos for secrets
+brew "gitleaks"
+# Open-source GitLab command-line tool
+brew "glab"
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Opinionated Go source code linter
+brew "go-critic"
+# Task is a task runner/build tool that aims to be simpler and easier to use
+brew "go-task"
+# Open source programming language to build simple/reliable/efficient software
+brew "go@1.21"
+# Open source programming language to build simple/reliable/efficient software
+brew "go@1.23"
+# Open source programming language to build simple/reliable/efficient software
+brew "go@1.25"
+# Fast linters runner for Go
+brew "golangci-lint"
+# Fast linters runner for Go
+brew "golangci-lint@1.64", link: true
+# Library access to GnuPG
+brew "gpgme"
+# Image processing tools collection
+brew "graphicsmagick"
+# GNU troff text-formatting system
+brew "groff"
+# Grammar Checker for Developers
+brew "harper"
+# Free Kerberos 5 implementation
+brew "heimdal"
+# Improved top (interactive process viewer)
+brew "htop"
+# Configurable static site generator
+brew "hugo"
+# Spell checker and morphological analyzer
+brew "hunspell"
+# Command-line benchmarking tool
+brew "hyperfine"
+# Implementation of malloc emphasizing fragmentation avoidance
+brew "jemalloc"
+# Lazier way to manage everything docker
+brew "lazydocker"
+# Provides library functionality for FIDO U2F & FIDO 2.0, including USB
+brew "libfido2"
+# Postgres C API library
+brew "libpq"
+# Extremely fast file and directory name linter
 brew "ls-lint"
+# Fast, async, resource-friendly link checker
 brew "lychee"
+# Apple Silicon Monitor Top written in Go Lang
+brew "mactop"
+# Collect a dossier on a person by username from thousands of sites
+brew "maigret"
+# Fast, flexible, config-based cli for linting Markdown/CommonMark files
 brew "markdownlint-cli2"
+# Small build system for use with gyp or CMake
 brew "ninja"
+# Fast and user friendly build system
 brew "meson"
-brew "mise"
+# Deep clean and optimize your Mac
+brew "mole"
+# Open source relational database management system
 brew "mysql"
+# Open source relational database management system
 brew "mysql-client"
+# Open source relational database management system
 brew "mysql@8.4"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
+# Pins GitHub Actions to full hashes and versions
+brew "pinact"
+# Execute binaries from Python packages in isolated environments
 brew "pipx"
-brew "pnpm"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Framework for managing multi-language pre-commit hooks
+brew "pre-commit"
+# Protocol buffers (Google's data interchange format)
 brew "protobuf"
+# Python version management
 brew "pyenv"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
+# Generic machine emulator and virtualizer
 brew "qemu"
+# Fast, configurable, extensible, flexible, and beautiful linter for Go
 brew "revive"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Wrapper around ripgrep that adds multiple rich file types
+brew "ripgrep-all"
+# Utility that provides fast incremental file transfer
 brew "rsync"
+# Collection of tools for managing UNIX services
 brew "runit"
+# Security health metrics for Open Source
+brew "scorecard"
+# Static analysis and lint tool, for (ba)sh scripts
+brew "shellcheck"
+# Autoformat shell script source code
+brew "shfmt"
+# TOML toolkit written in Rust
 brew "taplo"
+# Free software distribution for the TeX typesetting system
+brew "texlive"
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Source code spell checker
 brew "typos-cli"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Syntax-aware linter for prose
 brew "vale"
+# Internet file retriever
 brew "wget"
+# Port of OpenAI's Whisper model in C/C++
+brew "whisper.cpp"
+# Linter for YAML files
 brew "yamllint"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
-brew "dart-lang/dart/dart"
-brew "hougesen/tap/mdsf"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
+# Programming language designed for robustness, optimality, and clarity
+brew "zig"
+# Find security issues in GitHub Actions setups
+brew "zizmor"
+# E-books management software
+cask "calibre"
+# Brings the power of Copilot coding agent directly to your terminal
+cask "copilot-cli"
+# Screenshot software with built-in annotation tools
 cask "flameshot"
+# Web browser
 cask "google-chrome"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
+# Password manager compatible with KeePass
 cask "keeweb"
+# Clipboard manager
 cask "maccy"
+# Knowledge base that works on top of a local folder of plain text Markdown files
+cask "obsidian"
+# Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# Team communication and collaboration software
 cask "slack"
-cask "trackweight"
+cask "krishkrosh/apps/trackweight"
+# Open-source code editor
 cask "visual-studio-code"
-cask "wireshark-app"
 vscode "42crunch.vscode-openapi"
-vscode "aaron-bond.better-comments"
-vscode "astro-build.astro-vscode"
-vscode "chrischinchilla.vale-vscode"
-vscode "connor4312.esbuild-problem-matchers"
-vscode "cweijan.dbclient-jdbc"
+vscode "anthropic.claude-code"
 vscode "davidanson.vscode-markdownlint"
-vscode "dbaeumer.vscode-eslint"
-vscode "dcortes92.freemarker"
-vscode "deque-systems.vscode-axe-linter"
-vscode "docker.docker"
-vscode "donjayamanne.githistory"
-vscode "dotenv.dotenv-vscode"
-vscode "echoapi.echoapi-for-vscode"
 vscode "editorconfig.editorconfig"
-vscode "esbenp.prettier-vscode"
-vscode "github.codespaces"
-vscode "github.copilot"
-vscode "github.copilot-chat"
-vscode "github.remotehub"
 vscode "github.vscode-github-actions"
 vscode "github.vscode-pull-request-github"
 vscode "gitlab.gitlab-workflow"
 vscode "golang.go"
-vscode "google.geminicodeassist"
-vscode "hjb2012.vscode-es6-string-html"
+vscode "google.google-antigravity"
 vscode "huizhou.githd"
-vscode "humao.rest-client"
-vscode "joselitofilho.ginkgotestexplorer"
-vscode "joyceerhl.github-graphql-nb"
-vscode "joyceerhl.vscode-graphql-notebook"
 vscode "kumar-harsh.graphql-for-vscode"
-vscode "mathematic.vscode-latex"
-vscode "mcright.auto-save"
-vscode "mermade.openapi-lint"
 vscode "ms-azuretools.vscode-containers"
-vscode "ms-azuretools.vscode-docker"
 vscode "ms-python.debugpy"
-vscode "ms-python.isort"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
 vscode "ms-python.vscode-python-envs"
-vscode "ms-toolsai.jupyter"
-vscode "ms-toolsai.jupyter-keymap"
-vscode "ms-toolsai.jupyter-renderers"
-vscode "ms-toolsai.vscode-jupyter-cell-tags"
-vscode "ms-toolsai.vscode-jupyter-slideshow"
 vscode "ms-vscode-remote.remote-containers"
-vscode "ms-vscode-remote.remote-wsl"
 vscode "ms-vscode.live-server"
 vscode "ms-vscode.makefile-tools"
-vscode "ms-vscode.remote-repositories"
-vscode "ms-vsliveshare.vsliveshare"
-vscode "peterj.proto"
-vscode "plex.vscode-protolint"
-vscode "redhat.vscode-xml"
 vscode "redhat.vscode-yaml"
 vscode "ritwickdey.liveserver"
-vscode "ruschaaf.extended-embedded-languages"
 vscode "ryanluker.vscode-coverage-gutters"
 vscode "shd101wyy.markdown-preview-enhanced"
-vscode "shopify.ruby-lsp"
-vscode "steditor.line-endings"
 vscode "streetsidesoftware.code-spell-checker"
 vscode "streetsidesoftware.code-spell-checker-cspell-bundled-dictionaries"
 vscode "streetsidesoftware.code-spell-checker-ukrainian"
 vscode "tamasfe.even-better-toml"
-vscode "tekumara.typos-vscode"
-vscode "tobermory.es6-string-html"
-vscode "tomoki1207.pdf"
-vscode "tooltitudeteam.tooltitude-pb"
-vscode "unifiedjs.vscode-mdx"
-vscode "vs-publisher-1448185.keyoti-changeallendoflinesequence"
+vscode "techer.open-in-browser"
 vscode "vscodevim.vim"
-vscode "waderyan.gitblame"
-vscode "yy0931.vscode-sqlite3-editor"
 vscode "yzhang.markdown-all-in-one"
-vscode "ziyasal.vscode-open-in-github"
+go "github.com/githubnemo/CompileDaemon"
+go "github.com/rhysd/actionlint/cmd/actionlint"
+go "github.com/air-verse/air"
+go "k8s.io/code-generator/cmd/applyconfiguration-gen"
+go "golang.org/x/perf/cmd/benchstat"
+go "github.com/nyaruka/phonenumbers/cmd/buildmetadata"
+go "k8s.io/code-generator/cmd/client-gen"
+go "github.com/sivchari/containedctx/cmd/containedctx"
+go "k8s.io/code-generator/cmd/conversion-gen"
+go "github.com/sigstore/cosign/v3/cmd/cosign"
+go "github.com/ossf/criticality_score/v2/cmd/criticality_score"
+go "golang.org/x/tools/cmd/deadcode"
+go "k8s.io/code-generator/cmd/deepcopy-gen"
+go "k8s.io/code-generator/cmd/defaulter-gen"
+go "github.com/go-delve/delve/cmd/dlv"
+go "github.com/tienanr/docurift/cmd/docurift"
+go "go101.org/ebooktool"
+go "github.com/editorconfig-checker/editorconfig-checker/v4/cmd/editorconfig-checker"
+go "github.com/campoy/embedmd"
+go "fillmore-labs.com/errortype"
+go "github.com/ashanbrown/forbidigo"
+go "github.com/manuelarte/funcorder"
+go "github.com/nunnatsa/ginkgolinter/cmd/ginkgolinter"
+go "golang.org/x/review/git-codereview"
+go "github.com/github/git-sizer"
+go "github.com/nikolaydubina/go-cover-treemap"
+go "github.com/go-critic/go-critic/cmd/go-critic"
+go "github.com/google/go-licenses/v2"
+go "github.com/oligot/go-mod-upgrade"
+go "github.com/xdg-go/go-rewrap-errors"
+go "golang.org/dl/go1.15"
+go "golang.org/dl/go1.15.15"
+go "golang.org/dl/go1.16"
+go "golang.org/dl/go1.17"
+go "golang.org/dl/go1.17.13"
+go "golang.org/dl/go1.19.13"
+go "golang.org/dl/go1.20.13"
+go "golang.org/dl/go1.20.14"
+go "golang.org/dl/go1.21.13"
+go "golang.org/dl/go1.22.12"
+go "golang.org/dl/go1.23.10"
+go "golang.org/dl/go1.23.11"
+go "golang.org/dl/go1.23.12"
+go "golang.org/dl/go1.24.5"
+go "golang.org/dl/go1.26.0"
+go "golang.org/dl/go1.26rc3"
+go "go101.org/go101"
+go "go101.org/go101-quiz-tmd-addon"
+go "github.com/sanbricio/goconcurrencylint/cmd/goconcurrencylint"
+go "github.com/jgautheron/goconst/cmd/goconst"
+go "github.com/godoc-lint/godoc-lint/cmd/godoclint"
+go "github.com/joho/godotenv/cmd/godotenv"
+go "mvdan.cc/gofumpt"
+go "github.com/kojah/gohawk"
+go "golang.org/x/tools/cmd/goimports"
+go "github.com/golangci/golangci-lint/v2/cmd/golangci-lint"
+go "github.com/haya14busa/goplay/cmd/goplay"
+go "golang.org/x/tools/gopls"
+go "github.com/x-motemen/gore/cmd/gore"
+go "github.com/goreleaser/goreleaser/v2"
+go "github.com/xen0n/gosmopolitan/cmd/gosmopolitan"
+go "github.com/kortschak/gospel"
+go "github.com/cweill/gotests/gotests"
+go "golang.org/dl/gotip"
+go "golang.org/x/vuln/cmd/govulncheck"
+go "github.com/Zxilly/go-size-analyzer/cmd/gsa"
+go "github.com/ulikunitz/xz/cmd/gxz"
+go "github.com/josharian/impl"
+go "github.com/alexandear/import-gitlab-commits"
+go "k8s.io/code-generator/cmd/informer-gen"
+go "k8s.io/code-generator/cmd/lister-gen"
+go "github.com/containerd/ltag"
+go "github.com/iawia002/lux"
+go "github.com/vektra/mockery/v3"
+go "go.uber.org/mock/mockgen"
+go "golang.org/x/tools/gopls/internal/analysis/modernize/cmd/modernize"
+go "github.com/ldez/motoko"
+go "github.com/tinylib/msgp"
+go "go-simpler.org/musttag/cmd/musttag"
+go "golang.org/x/tools/go/analysis/passes/nilness/cmd/nilness"
+go "github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen"
+go "k8s.io/kube-openapi/cmd/openapi-gen"
+go "github.com/catenacyber/perfsprint"
+go "github.com/suzuki-shunsuke/pinact/cmd/pinact"
+go "github.com/alexandear/pkgimporters"
+go "github.com/alexandear/pkgm"
+go "golang.org/x/pkgsite/cmd/pkgsite"
+go "golang.org/x/pkgsite/cmd/internal/pkgsite-cli"
+go "google.golang.org/protobuf/cmd/protoc-gen-go"
+go "google.golang.org/grpc/cmd/protoc-gen-go-grpc"
+go "github.com/yoheimuta/protolint/cmd/protolint"
+go "github.com/mgechev/revive"
+go "github.com/quasilyte/go-ruleguard/cmd/ruleguard"
+go "github.com/boyter/scc/v3"
+go "mvdan.cc/sh/v3/cmd/shfmt"
+go "github.com/raskrebs/sonar"
+go "honnef.co/go/tools/cmd/staticcheck"
+go "golang.org/x/tools/cmd/stringer"
+go "github.com/swaggo/swag/cmd/swag"
+go "github.com/go-swagger/go-swagger/cmd/swagger"
+go "github.com/iyear/tdl"
+go "github.com/3bl3gamer/tg_history_dumper"
+go "github.com/mdempsky/unconvert"
+go "github.com/MirrexOne/unqueryvet/cmd/unqueryvet"
+go "github.com/unused-interface-methods/unused-interface-methods"
+go "github.com/ccoveille/usebacktick"
+go "github.com/ldez/usetesting/cmd/usetesting"
+go "k8s.io/code-generator/cmd/validation-gen"
+go "github.com/Boeing/config-file-validator/cmd/validator"
+go "github.com/opennota/check/cmd/varcheck"
+go "github.com/aarzilli/whydeadcode"
+go "src.techknowlogick.com/xgo"
+go "github.com/google/yamlfmt/cmd/yamlfmt"
+go "fillmore-labs.com/zerolint"
+npm "rea-agents"
