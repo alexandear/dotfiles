@@ -1,0 +1,10 @@
+# This configuration for the revive linter used for linting the revive's codebase itself.
+# See .github/workflows/lint.yaml.
+
+ignoreGeneratedHeader = false
+severity = "warning"
+confidence = 0.5
+errorCode = 1
+warningCode = 1
+
+[rule.use-new]
