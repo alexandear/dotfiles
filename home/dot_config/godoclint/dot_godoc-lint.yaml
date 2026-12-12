@@ -1,0 +1,4 @@
+version: "1.0"
+default: basic
+options:
+  start-with-name/include-unexported: true
