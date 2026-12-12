@@ -9,9 +9,10 @@ pager:
 # Aliases allow you to create nicknames for gh commands
 aliases:
     co: pr checkout
-    cl: '!gh repo view --json nameWithOwner --jq .nameWithOwner "$1" | xargs -I% gh repo clone "%" ~/src/github.com/%'
-    clop: '!gh repo view --json nameWithOwner --jq .nameWithOwner "$1" | xargs -I% sh -c "gh repo clone "%" ~/src/github.com/% && code -r ~/src/github.com/%"'
-    f: 'repo fork --org alexandear-org --remote --default-branch-only'
+    cl: '!gh repo view --json nameWithOwner --jq .nameWithOwner "$1" | xargs -I% gh repo clone "git@github.com:%.git" ~/src/github.com/%'
+    clop: '!gh repo view --json nameWithOwner --jq .nameWithOwner "$1" | xargs -I% sh -c "gh repo clone "git@github.com:%.git" ~/src/github.com/% && code -r ~/src/github.com/%"'
+    f: '!gh repo fork --org alexandear-org --remote --default-branch-only && gh repo set-default $(basename $(dirname $(pwd)))/$(basename $(pwd))'
     homework: issue list --assignee @me
     sw: auth switch
+    prw: '!git push && gh pr create --web'
 version: "1"
